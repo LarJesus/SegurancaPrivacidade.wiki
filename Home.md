@@ -23,6 +23,10 @@ Nome: Manoelina Pauzner
 Cargo: Diretora Administrativa
 E-mail: mano.pauzner@larjesuscriancas.org.br
 
+Nome: Sergio Estrela Martins
+Cargo: Presidente
+E-mail: sergio.estrela@larjesuscriancas.org.br
+
 ## Contato e Suporte
 Se você tiver dúvidas, preocupações ou sugestões sobre segurança da informação e privacidade, por favor, entre em contato com a equipe responsável. Estamos aqui para ajudar!
 
