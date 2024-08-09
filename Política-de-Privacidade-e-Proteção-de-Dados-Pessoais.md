@@ -8,6 +8,8 @@ Dentre deste objetivo, pode-se destacar as seguintes finalidades essenciais:
 * Documentar e comunicar oportunamente todas as políticas, procedimentos e boas práticas relacionadas à privacidade
 * Nortear todos os USUÁRIOS no exercício de suas atividades quando houver relação com dados pessoais
 
+Corfome [Políticas de Segurança da Informação](https://github.com/LarJesus/SegurancaPrivacidade/wiki/_new#)
+
 # TERMOS E DEFINIÇÕES
 **AUTORIDADE NACIONAL DE PROTEÇÃO DE DADOS (ANPD)  : **órgão da administração pública federal responsável por zelar pela proteção de dados pessoais e por implementar e fiscalizar o cumprimento da LGPD no Brasil.
 
