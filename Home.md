@@ -5,6 +5,8 @@
 ## Sobre Nós
 Bem-vindo à nossa wiki dedicada à segurança da informação e privacidade! Somos uma organização não governamental comprometida com a proteção dos dados de todos que interagem conosco. Este espaço foi criado para garantir que todos tenham acesso fácil às nossas políticas, procedimentos e recursos de segurança e privacidade.
 
+Skyshield altera aqui
+
 ## Objetivo desta Wiki
 Nosso objetivo é fornecer orientação clara e acessível sobre como protegemos as informações em nossa OSC. Aqui, você encontrará as políticas que guiam nossas práticas de segurança e privacidade, além de procedimentos que devem ser seguidos para garantir a segurança dos dados.
 
