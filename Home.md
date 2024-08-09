@@ -12,7 +12,7 @@ Nosso objetivo é fornecer orientação clara e acessível sobre como protegemos
 [Política de Privacidade](https://github.com/LarJesus/SegurancaPrivacidade/wiki/Pol%C3%ADtica-de-Privacidade-e-Prote%C3%A7%C3%A3o-de-Dados-Pessoais)
 
 ## Últimas Atualizações
-[Nova Política de Privacidade Publicada (Agosto 2024)](https://github.com/LarJesus/SegurancaPrivacidade/wiki/_new#)
+[Nova Política de Privacidade Publicada (Agosto 2024)](https://github.com/LarJesus/SegurancaPrivacidade/wiki/Pol%C3%ADtica-de-Privacidade-e-Prote%C3%A7%C3%A3o-de-Dados-Pessoais)
 Adicionamos uma nova política de privacidade para garantir maior transparência e segurança na coleta e uso dos dados.
 
 ## Próximos Passos
