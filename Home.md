@@ -1,3 +1,5 @@
+![](https://github.com/LarJesus/SegurancaPrivacidade/blob/main/LOGO_01.png)
+
 # Bem-vindo à Wiki de Segurança da Informação e Privacidade
 
 ## Sobre Nós
