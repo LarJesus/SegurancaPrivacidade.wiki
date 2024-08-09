@@ -9,10 +9,7 @@ Nosso objetivo é fornecer orientação clara e acessível sobre como protegemos
 ## Como Navegar
 Índice
 [Políticas de Segurança da Informação](https://github.com/LarJesus/SegurancaPrivacidade/wiki/_new#)
-[Procedimentos de Segurança](https://github.com/LarJesus/SegurancaPrivacidade/wiki/_new#)
 [Política de Privacidade](https://github.com/LarJesus/SegurancaPrivacidade/wiki/_new#)
-[Ferramentas e Recursos](https://github.com/LarJesus/SegurancaPrivacidade/wiki/_new#)
-[Contato e Suporte](https://github.com/LarJesus/SegurancaPrivacidade/wiki/_new#)
 
 ## Últimas Atualizações
 [Nova Política de Privacidade Publicada (Agosto 2024)](https://github.com/LarJesus/SegurancaPrivacidade/wiki/_new#)
